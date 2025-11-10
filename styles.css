@@ -1,0 +1,130 @@
+/* Import des polices Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+
+/* Style de base */
+body {
+  background-color: #ec6307;
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Grouping pour les titres */
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #007bff;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.4rem; }
+
+/* Liens */
+a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Conteneur principal */
+.container {
+  width: 500px;
+  margin: 0 auto;
+}
+
+/* Carte blanche */
+.card-white {
+  background: white;
+  padding: 30px;
+  border: 1px solid lightgrey;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  margin: 20px 0;
+}
+
+/* Image circulaire */
+.img-circle {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+}
+
+/* Texte centré */
+.text-center {
+  text-align: center;
+}
+
+/* Bouton bleu */
+.btn-blue {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Liste inline pour icônes sociales */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 20px;
+}
+
+/* Sélecteur descendant pour les boutons dans les cards */
+.card .btn-blue {
+  margin-top: 20px;
+}
+
+/* =============================== */
+/*          MEDIA QUERIES          */
+/* =============================== */
+
+/* Écrans < 960px */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+/* Écrans < 720px */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+  .img-circle {
+    width: 120px;
+    height: 120px;
+  }
+  body {
+    padding: 15px;
+  }
+}
+
+/* Écrans < 540px (mobile) */
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+  .img-circle {
+    width: 100px;
+    height: 100px;
+  }
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.2rem; }
+  p { font-size: 0.9rem; }
+}
